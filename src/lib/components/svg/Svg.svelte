@@ -8,7 +8,7 @@
   class:fa-flip-vertical={flip === 'vertical'}
   {width}
   {height}
-  aria-label={label}
+  aria-label={label || undefined}
   role={label ? 'img' : 'presentation'}
   viewBox={box}
   {style}
